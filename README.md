@@ -14,7 +14,7 @@ predição de diabetes, com ênfase em métricas sensíveis ao contexto clínico
 ## Modelos Utilizados
 - Random Forest
 - XGBoost
-- Rede Neural (TensorFlow / Keras)
+
 
 ## Metodologia
 1. Análise exploratória inicial baseada na distribuição de frequência das variáveis.
