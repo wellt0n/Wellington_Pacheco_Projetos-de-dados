@@ -1,0 +1,11 @@
+# Dados
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Spyder
+.spyderproject
+.spyderworkspace
